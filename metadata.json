@@ -1,0 +1,8 @@
+{
+  "name": "Tally Prime with GST Notes",
+  "description": "Structured desktop-style e-learning notes viewer for Disha Computers students studying Tally Prime with GST.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
